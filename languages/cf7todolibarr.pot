@@ -1,0 +1,107 @@
+# Copyright (C) 2026 Contact Form 7 to Dolibarr
+# This file is distributed under the same license as the Contact Form 7 to Dolibarr package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Contact Form 7 to Dolibarr 1.0.0\n"
+"Report-Msgid-Bugs-To: antonella.framework@carlos-herrera.com\n"
+"POT-Creation-Date: 2026-01-28 06:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Plugin Name of the plugin
+msgid "Contact Form 7 to Dolibarr"
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://antonellaframework.com"
+msgstr ""
+
+#. Description of the plugin
+msgid "Sends Contact Form 7 submissions to Dolibarr CRM/ERP via REST API."
+msgstr ""
+
+#. Author of the plugin
+msgid "Carlos Herrera"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://carlos-herrera.com"
+msgstr ""
+
+#: src/Controllers/CF7Controller.php:59
+msgid "⚙️ CF7 to Dolibarr Settings"
+msgstr ""
+
+#: src/Controllers/CF7Controller.php:62
+msgid "✅ Settings saved successfully"
+msgstr ""
+
+#: src/Controllers/CF7Controller.php:73
+msgid "Dolibarr URL"
+msgstr ""
+
+#: src/Controllers/CF7Controller.php:82
+msgid "Full URL to your Dolibarr instance (without trailing slash)"
+msgstr ""
+
+#: src/Controllers/CF7Controller.php:88
+msgid "API Key (DOLAPIKEY)"
+msgstr ""
+
+#: src/Controllers/CF7Controller.php:97
+msgid "Generate this in Dolibarr: Home → Setup → Modules → API/Web services"
+msgstr ""
+
+#: src/Controllers/CF7Controller.php:103
+msgid "Dolibarr Entity Type"
+msgstr ""
+
+#: src/Controllers/CF7Controller.php:107
+msgid "Third Party (Prospect/Lead - client=2)"
+msgstr ""
+
+#: src/Controllers/CF7Controller.php:108
+msgid "Contact"
+msgstr ""
+
+#: src/Controllers/CF7Controller.php:110
+msgid "Third Party creates prospects/leads in Dolibarr (recommended)"
+msgstr ""
+
+#: src/Controllers/CF7Controller.php:116
+msgid "Field Mapping (JSON)"
+msgstr ""
+
+#: src/Controllers/CF7Controller.php:124
+msgid "Map CF7 field names to Dolibarr fields (JSON format). Leave empty for auto-mapping."
+msgstr ""
+
+#: src/Controllers/CF7Controller.php:132
+msgid "💾 Save Settings"
+msgstr ""
+
+#: src/Controllers/CF7Controller.php:138
+msgid "📋 Test Connection"
+msgstr ""
+
+#: src/Controllers/CF7Controller.php:141
+msgid "Test Dolibarr Connection"
+msgstr ""
+
+#: src/Controllers/CF7Controller.php:224
+#, php-format
+msgid "Connection successful! Dolibarr v%s (%s)"
+msgstr ""
+
+#: src/Services/DolibarrService.php:31
+msgid "Dolibarr URL and API Key must be configured"
+msgstr ""
+
+#: src/Services/DolibarrService.php:67
+msgid "Dolibarr not configured"
+msgstr ""

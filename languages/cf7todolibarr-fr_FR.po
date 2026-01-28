@@ -1,0 +1,132 @@
+# Translation of Contact Form 7 to Dolibarr in French (France)
+# This file is distributed under the same license as the Contact Form 7 to Dolibarr package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Contact Form 7 to Dolibarr 1.0.0\n"
+"Report-Msgid-Bugs-To: antonella.framework@carlos-herrera.com\n"
+"POT-Creation-Date: 2026-01-28 06:00+0000\n"
+"PO-Revision-Date: 2026-01-28 12:00+0100\n"
+"Last-Translator: Carlos Herrera <hi@carlos-herrera.com>\n"
+"Language-Team: French <fr@li.org>\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Manual\n"
+
+#. Plugin Name of the plugin
+msgid "Contact Form 7 to Dolibarr"
+msgstr "Contact Form 7 vers Dolibarr"
+
+#. Plugin URI of the plugin
+msgid "https://antonellaframework.com"
+msgstr "https://antonellaframework.com"
+
+#. Description of the plugin
+msgid "Sends Contact Form 7 submissions to Dolibarr CRM/ERP via REST API."
+msgstr "Envoie les soumissions Contact Form 7 vers Dolibarr CRM/ERP via l'API REST."
+
+#. Author of the plugin
+msgid "Carlos Herrera"
+msgstr "Carlos Herrera"
+
+#. Author URI of the plugin
+msgid "https://carlos-herrera.com"
+msgstr "https://carlos-herrera.com"
+
+#: src/Controllers/CF7Controller.php:59
+msgid "⚙️ CF7 to Dolibarr Settings"
+msgstr "⚙️ Paramètres CF7 vers Dolibarr"
+
+#: src/Controllers/CF7Controller.php:62
+msgid "✅ Settings saved successfully"
+msgstr "✅ Paramètres enregistrés avec succès"
+
+#: src/Controllers/CF7Controller.php:73
+msgid "Dolibarr URL"
+msgstr "URL Dolibarr"
+
+#: src/Controllers/CF7Controller.php:82
+msgid "Full URL to your Dolibarr instance (without trailing slash)"
+msgstr "URL complète de votre instance Dolibarr (sans barre oblique finale)"
+
+#: src/Controllers/CF7Controller.php:88
+msgid "API Key (DOLAPIKEY)"
+msgstr "Clé API (DOLAPIKEY)"
+
+#: src/Controllers/CF7Controller.php:98
+msgid "Generate this in Dolibarr: Home → Setup → Modules → API/Web services"
+msgstr "Générez ceci dans Dolibarr : Accueil → Configuration → Modules → API/Services Web"
+
+#: src/Controllers/CF7Controller.php:104
+msgid "Dolibarr Entity Type"
+msgstr "Type d'entité Dolibarr"
+
+#: src/Controllers/CF7Controller.php:107
+msgid "Third Party - Prospect/Lead (client=2)"
+msgstr "Tiers - Prospect/Lead (client=2)"
+
+#: src/Controllers/CF7Controller.php:108
+msgid "Third Party - Customer (client=1)"
+msgstr "Tiers - Client (client=1)"
+
+#: src/Controllers/CF7Controller.php:109
+msgid "Third Party - Supplier (client=4)"
+msgstr "Tiers - Fournisseur (client=4)"
+
+#: src/Controllers/CF7Controller.php:110
+msgid "Contact"
+msgstr "Contact"
+
+#: src/Controllers/CF7Controller.php:112
+msgid "Select the type of entity to create in Dolibarr when a form is submitted"
+msgstr "Sélectionnez le type d'entité à créer dans Dolibarr lors de la soumission d'un formulaire"
+
+#: src/Controllers/CF7Controller.php:117
+msgid "Field Mapping (JSON)"
+msgstr "Mappage des champs (JSON)"
+
+#: src/Controllers/CF7Controller.php:120
+msgid "Open Visual JSON Editor"
+msgstr "Ouvrir l'éditeur visuel JSON"
+
+#: src/Controllers/CF7Controller.php:128
+msgid "Map CF7 field names to Dolibarr fields (JSON format). Leave empty for auto-mapping."
+msgstr "Mapper les noms de champs CF7 vers les champs Dolibarr (format JSON). Laisser vide pour le mappage automatique."
+
+#: src/Controllers/CF7Controller.php:134
+msgid "💾 Save Settings"
+msgstr "💾 Enregistrer les paramètres"
+
+#: src/Controllers/CF7Controller.php:142
+msgid "📋 Test Connection"
+msgstr "📋 Tester la connexion"
+
+#: src/Controllers/CF7Controller.php:144
+msgid "Test Dolibarr Connection"
+msgstr "Tester la connexion Dolibarr"
+
+#: src/Controllers/CF7Controller.php:150
+msgid "Translations"
+msgstr "Traductions"
+
+#: src/Controllers/CF7Controller.php:152
+msgid "Compile Translations (.mo)"
+msgstr "Compiler les traductions (.mo)"
+
+#: src/Controllers/CF7Controller.php:155
+msgid "Click this button to compile .po files to .mo format after editing translations."
+msgstr "Cliquez sur ce bouton pour compiler les fichiers .po au format .mo après avoir modifié les traductions."
+
+#: src/Controllers/CF7Controller.php:223
+msgid "Connection successful! Dolibarr v%s (%s)"
+msgstr "Connexion réussie ! Dolibarr v%s (%s)"
+
+#: src/Services/DolibarrService.php:31
+msgid "Dolibarr URL and API Key must be configured"
+msgstr "L'URL Dolibarr et la clé API doivent être configurées"
+
+#: src/Services/DolibarrService.php:67
+msgid "Dolibarr not configured"
+msgstr "Dolibarr non configuré"

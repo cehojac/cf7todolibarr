@@ -1,0 +1,51 @@
+{
+    "name":"cehojac/cf7-to-dolibarr",
+    "version":"1.0.0",
+    "keywords": ["contact-form-7", "dolibarr", "wordpress", "crm", "integration", "antonella-framework"],
+    "prefer-stable": true,
+    "minimum-stability": "dev",
+    "description":"WordPress plugin to send Contact Form 7 submissions to Dolibarr CRM/ERP via REST API. Developed with Antonella Framework.",
+    "type":"wordpress-plugin",
+    "homepage": "https://carlos-herrera.com/plugins/cf7-to-dolibarr",
+    "authors": [
+        {
+            "name": "Carlos Herrera",
+            "email": "hi@carlos-herrera.com",
+            "homepage": "https://carlos-herrera.com",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "email": "antonella.framework@carlos-herrera.com",
+        "docs" : "https://antonellaframework.com/en/documentacion"
+    },
+    "repositories":[
+        {
+            "type":"composer",
+            "url":"https://wpackagist.org"
+        }
+    ],
+    "license": "MIT",
+    "require":{
+        "php": ">=8.0.0"
+    },
+    "require-dev":{
+    },
+    "autoload": {
+        "psr-4": {"CFTODOLI\\": "src/"},
+        "files": [
+            "src/helpers.php"
+        ]
+    },
+    "extra": {
+        "installer-paths": {
+            "vendor/{$name}/": ["type:wordpress-plugin","wordpress-muplugin"]
+        }
+    },
+    "scripts":{
+        "post-create-project-cmd": [
+            "php antonella namespace",
+            "php antonella updateproject"
+        ]
+    }
+}
